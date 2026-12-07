@@ -1,0 +1,83 @@
+/* Sivelor marka paleti. Web ve panel bu dosyayı ortak kullanır. */
+:root {
+  --brand-ink: #1c1d20;
+  --brand-paper: #f6f5f2;
+  --brand-muted: #59606a;
+  --brand-surface: #eae9e5;
+  --brand-white: #ffffff;
+  --brand-dark-bg: #1b1b1d;
+  --brand-dark-surface: #252527;
+  --brand-dark-text: #ebebed;
+  --brand-dark-border: #444447;
+  /* CMYK yalnızca baskı önizleme / içerik aksanı için kullanılır. */
+  --print-preview-c: #00a6d6;
+  --print-preview-m: #d12b83;
+  --print-preview-y: #e7b924;
+  --print-preview-k: var(--brand-ink);
+}
+
+@layer base {
+  :root {
+    --background: var(--brand-paper);
+    --foreground: var(--brand-ink);
+    --card: var(--brand-white);
+    --card-foreground: var(--brand-ink);
+    --popover: var(--brand-white);
+    --popover-foreground: var(--brand-ink);
+    --primary: var(--brand-ink);
+    --primary-foreground: var(--brand-white);
+    --secondary: var(--brand-surface);
+    --secondary-foreground: var(--brand-ink);
+    --muted: var(--brand-surface);
+    --muted-foreground: var(--brand-muted);
+    --accent: var(--brand-surface);
+    --accent-foreground: var(--brand-ink);
+    --border: #d9d8d3;
+    --input: #d9d8d3;
+    --ring: var(--brand-muted);
+    --sidebar: var(--brand-white);
+    --sidebar-foreground: var(--brand-ink);
+    --sidebar-primary: var(--brand-ink);
+    --sidebar-primary-foreground: var(--brand-white);
+    --sidebar-accent: var(--brand-surface);
+    --sidebar-accent-foreground: var(--brand-ink);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--brand-muted);
+    --sivelor-primary: var(--brand-ink);
+    --sivelor-bg: var(--brand-paper);
+    --sivelor-card-bg: var(--brand-white);
+    --sivelor-text: var(--brand-ink);
+  }
+
+  .dark {
+    --background: var(--brand-dark-bg);
+    --foreground: var(--brand-dark-text);
+    --card: var(--brand-dark-surface);
+    --card-foreground: var(--brand-dark-text);
+    --popover: var(--brand-dark-surface);
+    --popover-foreground: var(--brand-dark-text);
+    --primary: var(--brand-dark-text);
+    --primary-foreground: var(--brand-ink);
+    --secondary: #303033;
+    --secondary-foreground: var(--brand-dark-text);
+    --muted: #303033;
+    --muted-foreground: #a9a9ad;
+    --accent: #39393c;
+    --accent-foreground: var(--brand-dark-text);
+    --border: var(--brand-dark-border);
+    --input: var(--brand-dark-border);
+    --ring: #b0b0b4;
+    --sidebar: var(--brand-dark-surface);
+    --sidebar-foreground: var(--brand-dark-text);
+    --sidebar-primary: var(--brand-dark-text);
+    --sidebar-primary-foreground: var(--brand-ink);
+    --sidebar-accent: #39393c;
+    --sidebar-accent-foreground: var(--brand-dark-text);
+    --sidebar-border: var(--brand-dark-border);
+    --sidebar-ring: #b0b0b4;
+    --sivelor-primary: var(--brand-muted);
+    --sivelor-bg: var(--brand-dark-bg);
+    --sivelor-card-bg: var(--brand-dark-surface);
+    --sivelor-text: var(--brand-dark-text);
+  }
+}
