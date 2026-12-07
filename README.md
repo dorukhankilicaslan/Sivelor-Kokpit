@@ -40,5 +40,7 @@ npm run dev      # geliştirme modu (kod değişince anında yenilenir)
 - `src/shims/`: `next/dynamic` ve `next/navigation` için küçük yerel karşılıklar
 
 ## Online demo (GitHub Pages)
-`.github/workflows/pages.yml`, `kokpit-standalone` branch'ine her push'ta uygulamayı derleyip
+`.github/workflows/pages.yml`, `main` (veya `kokpit-standalone`) branch'ine her push'ta uygulamayı derleyip
 GitHub Pages'e yayınlar. Depoda **Settings → Pages → Source = GitHub Actions** seçili olmalı.
+
+Canlı demo: https://dorukhankilicaslan.github.io/Sivelor-Kokpit/

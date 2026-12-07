@@ -4,7 +4,7 @@ name: Deploy Kokpit to Pages
 
 on:
   push:
-    branches: [kokpit-standalone]
+    branches: [main, kokpit-standalone]
   workflow_dispatch:
 
 permissions:
